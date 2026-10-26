@@ -16,7 +16,7 @@
 
 ## About
 
-I have 5+ years of experience building **FinTech and e-transformation platforms**. My focus is multi-tenant SaaS architecture, modular design systems and complex financial workflows.
+I have 6+ years of experience building **FinTech and e-transformation platforms**. My focus is multi-tenant SaaS architecture, modular design systems and complex financial workflows.
 
 I lead frontend teams, set architecture standards and take products from schema to production on my own infrastructure. That covers the database, the API, the UI and deployment.
 
