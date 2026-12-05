@@ -29,7 +29,7 @@ I lead frontend teams, set architecture standards and take products from schema 
 
 ## 💼 Experience
 
-**Senior Frontend Engineer** · Mersel Yazılım A.Ş. | NES Transform · *Jun 2024 – Present*
+**Senior Frontend Engineer** · Mersel Yazılım A.Ş. | NES Transform · *Jun 2024 – Oct 2026*
 - I lead frontend development of **Finsel**, an accounting and financial management platform, and **eTV2**, an enterprise e-transformation platform (e-invoice, e-archive, e-despatch) for multi-tenant customers.
 - I designed and maintain a feature-based architecture with **30+ domain modules** across both platforms.
 - I built the **Mersel Design System**, which several enterprise products use.
